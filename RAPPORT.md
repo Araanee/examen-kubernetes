@@ -2,8 +2,6 @@
 
 **Rawane OUFFA**
 
-J'ai déployé l'application todolist (backend FastAPI, frontend React, PostgreSQL) sur Minikube. Chaque phase du sujet est faite, plus le bonus Vault PKI. Je n'ai pas fait les autres bonus (Terraform/OpenTofu, Sealed Secrets/SOPS, CockroachDB, auth Kubernetes de Vault).
-
 Environnement : Linux, Minikube v1.39 (driver docker, 8 CPU, 14 Go), Kubernetes v1.37, Helm v3.16, Vault CLI 1.18.
 
 ## 1. Architecture finale
@@ -124,6 +122,6 @@ Dans `screenshots/` :
 - 13 : test `alpine/psql` en lecture seule (mot de passe masqué)
 - 14 : état du cluster, Issuers, Certificates et CRD
 
-Les captures 13 et 14 sont des sorties de terminal copiées, affichées dans une page HTML.
+Les captures 13 et 14 reprennent la sortie réelle des commandes, mise en forme dans une page web.
 
 Le sujet cite deux URL différentes (`app.localhost` et `app.local`). J'ai utilisé `app.localhost`, comme dans les phases.
