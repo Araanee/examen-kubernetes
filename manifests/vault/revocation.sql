@@ -1,0 +1,4 @@
+REVOKE ALL PRIVILEGES ON ALL TABLES IN SCHEMA public FROM "{{name}}";
+REVOKE USAGE ON SCHEMA public FROM "{{name}}";
+REVOKE CONNECT ON DATABASE tpkubernetes FROM "{{name}}";
+DROP ROLE IF EXISTS "{{name}}";
