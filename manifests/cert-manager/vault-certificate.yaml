@@ -1,0 +1,15 @@
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: app-localhost-vault-tls
+  namespace: todolist
+spec:
+  secretName: app-localhost-vault-tls
+  commonName: app.localhost
+  dnsNames:
+  - app.localhost
+  duration: 720h
+  renewBefore: 240h
+  issuerRef:
+    name: vault-issuer
+    kind: Issuer
